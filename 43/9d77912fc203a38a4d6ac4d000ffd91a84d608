@@ -1,0 +1,14 @@
+edx_lint/files/common_constraints.txt
+  h_fb8bef5ca3a224 27-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "439d77912fc203a38a4d6ac4d000ffd91a84d608",
+  "prompts": {},
+  "humans": {
+    "h_fb8bef5ca3a224": {
+      "author": "Troy Sankey <tsankey@2u.com>"
+    }
+  }
+}
